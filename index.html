@@ -1,0 +1,18 @@
+---
+layout: default
+home: true
+---
+{% if site.posts.size > 0 %}
+<ul class="posts">
+{% for post in site.posts %}
+  <li>
+    <a href="{{ post.url | relative_url }}">
+      <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%d.%m.%Y' }}</time>
+      <span>{{ post.title }}</span>
+    </a>
+  </li>
+{% endfor %}
+</ul>
+{% else %}
+<p class="soon">Bald mehr.</p>
+{% endif %}

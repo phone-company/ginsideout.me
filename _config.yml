@@ -1,0 +1,8 @@
+title: ginsideout.me
+description: Der Blog ginsideout.me von Andree Wijchers.
+url: https://ginsideout.me
+lang: de
+timezone: Europe/Berlin
+permalink: /:year/:month/:title/
+exclude:
+  - README.md
