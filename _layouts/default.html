@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#000000">
 <meta name="color-scheme" content="dark">
@@ -19,7 +19,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="{{ '/assets/favicon.svg' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=20261215c">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=20261215d">
 <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ '/feed.xml' | relative_url }}">
 </head>
 <body{% if page.home %} class="home"{% endif %}>
@@ -34,5 +34,6 @@
   <a href="{{ '/datenschutz/' | relative_url }}">Datenschutz</a>
   <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
 </footer>
+{% if page.home %}<script src="{{ '/assets/suche.js' | relative_url }}?v=1" defer></script>{% endif %}
 </body>
 </html>
