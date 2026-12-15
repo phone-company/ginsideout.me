@@ -1,0 +1,29 @@
+@font-face { font-family: "Doto"; src: url("doto.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; background: #000; color: #e4e2e0;
+  font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+header, main, footer { width: 100%; max-width: 680px; margin: 0 auto; padding-inline: 20px; }
+header { padding-top: 32px; }
+.logo { display: block; width: 260px; max-width: 100%; }
+.logo img { display: block; width: 100%; height: auto; }
+.home header { padding-top: 14vh; }
+.home .logo { width: 640px; margin: 0 auto; }
+main { flex: 1; padding-block: 48px; }
+h1, h2, h3, .soon, .date, time { font-family: "Doto", ui-monospace, monospace; font-weight: 700; letter-spacing: 0.02em; }
+h1 { font-size: clamp(30px, 6vw, 42px); line-height: 1.15; margin: 0 0 28px; }
+h2 { font-size: 24px; margin: 36px 0 10px; }
+h3 { font-size: 20px; margin: 28px 0 8px; }
+a { color: inherit; text-underline-offset: 4px; }
+a:hover { color: #fff; }
+article img { max-width: 100%; height: auto; }
+.soon { text-align: center; font-size: 26px; color: #b5b3b0; }
+.date { color: #a3a19e; margin: 0 0 6px; }
+.back { margin-top: 48px; }
+.posts { list-style: none; margin: 0; padding: 0; }
+.posts li { border-top: 1px dotted #4a4948; }
+.posts a { display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 18px 0; text-decoration: none; }
+.posts time { color: #a3a19e; min-width: 8.5em; }
+.posts span { font-family: "Doto", ui-monospace, monospace; font-weight: 700; letter-spacing: 0.02em; font-size: 22px; line-height: 1.3; }
+footer { display: flex; justify-content: center; gap: 24px; padding-block: 24px 32px; font-size: 14px; color: #a3a19e; }
+footer a { text-decoration: none; }
