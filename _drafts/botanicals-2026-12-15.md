@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Botanicals · 15.12."
+title: "Botanicals #1"
 ---
 
 Drei Fundstücke aus Technik, Kunst und Kurioses, jeweils mit Link und Datum.
