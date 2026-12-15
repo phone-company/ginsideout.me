@@ -3,16 +3,22 @@ layout: post
 title: "Botanicals · 15.12."
 ---
 
-Zwei Fundstücke aus Technik und Kurioses, jeweils mit Link und Datum.
+Drei Fundstücke aus Technik, Kunst und Kurioses, jeweils mit Link und Datum.
 
 ## Technik
 
-Western Digital stellt TrackFlex vor: Festplatten für Rechenzentren lassen sich zwischen herkömmlicher (CMR) und überlappender Aufzeichnung (UltraSMR) umschalten. Mit UltraSMR passt laut Hersteller bis zu ein Viertel mehr Daten auf dieselbe Platte, vier Laufwerke ersetzen dann fünf. Umgestellt wird per Befehl; TechSpot weist darauf hin, dass die Platte dabei neu formatiert werden muss. Zu den Lieferterminen machen die Quellen unterschiedliche Angaben. (8.12.)
+Das Start-up Aalo Atomics will Atomreaktoren am Fließband bauen und per Lkw ausliefern. Ein Testreaktor ohne Leistung erreichte im Juli in Idaho die Kritikalität. Bis 2030 sollen 100 Reaktoren im Jahr entstehen; das ist laut Gadget Review ein Ziel, kein erreichter Wert. Der Reaktor in voller Größe braucht noch eine Genehmigung. (9.12.)
 
-[Western Digital](https://www.westerndigital.com/company/newsroom/press-releases/2026/2026-12-08-wd-introduces-trackflex-technology) · [TechSpot](https://www.techspot.com/news/114934-western-digital-trackflex-tech-unlocks-25-more-hdd.html)
+[TechSpot](https://www.techspot.com/news/114891-nuclear-industry-trying-new-idea-make-reactors-like.html) · [Gadget Review](https://www.gadgetreview.com/nuclear-reactors-could-soon-roll-off-factory-assembly-lines-like-trucks)
+
+## Kunst
+
+In Genf sind bei der Sanierung eines Altstadthauses Teile einer bemalten Decke aufgetaucht, mit Putten-Medaillons nach Vorlagen von Otto van Veen. Sie stammt wohl von 1628 und diente im 18. Jahrhundert als Unterlage für einen Boden. Der Eigentümer schenkt sie dem Musée d'art et d'histoire; ab März 2027 sind drei Teile zu sehen. (10.12.)
+
+[The Art Newspaper](https://www.theartnewspaper.com/2026/12/10/lost-16th-century-painted-ceiling-uncovered-during-house-restoration-to-go-on-show-in-geneva)
 
 ## Kurioses
 
-In Kalifornien hat ein Team um den Ballonpiloten Jonathan Trappe ein Haus mit rund 600 Heliumballons in die Luft gehoben. Ziel war der Rekord für den längsten Heliumballonflug, der bei mehr als 13 Stunden liegt. Nach gut acht Stunden landete das Haus laut IBTimes ungeplant vor dem Ziel Arizona. (11.12.)
+Das beste Bild der Comedy Wildlife Awards 2026 zeigt ein Eichhörnchen, das in Kalifornien auf einen jungen Uhu springt. Fotograf ist Kevin Lohman; mehr als 10.000 Fotos aus 112 Ländern waren eingereicht. Der Uhu fällt laut Discover Wildlife unverletzt ins Gras. (9.12.)
 
-[Futurism](https://futurism.com/advanced-transport/house-launches-into-california-skies-carried-by-600-balloons) · [IBTimes](https://www.ibtimes.co.uk/real-life-house-guinness-record-attempt-1838255)
+[PetaPixel](https://petapixel.com/2026/12/09/all-the-hilarious-2026-nikon-comedy-wildlife-award-winning-photos/) · [Discover Wildlife](https://www.discoverwildlife.com/photography/nikon-comedy-wildlife-awards-2026)
