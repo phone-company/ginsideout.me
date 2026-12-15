@@ -24,5 +24,6 @@ article img { max-width: 100%; height: auto; }
 .posts li { border-top: 1px dotted #4a4948; }
 .posts a { display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 18px 0; text-decoration: none; }
 .posts time { color: #a3a19e; min-width: 8.5em; }
+.posts span { font-family: "Doto", ui-monospace, monospace; font-weight: 700; letter-spacing: 0.02em; font-size: 22px; line-height: 1.3; }
 footer { display: flex; justify-content: center; gap: 24px; padding-block: 24px 32px; font-size: 14px; color: #a3a19e; }
 footer a { text-decoration: none; }
