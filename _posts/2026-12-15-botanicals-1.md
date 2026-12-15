@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Botanicals #1"
+date: 2026-12-15 18:00:00 +0100
 ---
 
 Drei Fundstücke aus Technik, Kunst und Kurioses, jeweils mit Link und Datum.
