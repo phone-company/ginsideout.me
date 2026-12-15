@@ -40,3 +40,7 @@ footer a { text-decoration: none; }
 .hinweis:empty { display: none; }
 
 .suche:focus { outline: none; border-style: solid; border-color: #e4e2e0; }
+
+figure { margin: 28px 0; }
+figure img { display: block; width: 100%; height: auto; }
+figcaption { margin-top: 8px; color: #a3a19e; font-size: 14px; line-height: 1.5; }
