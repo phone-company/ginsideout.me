@@ -31,11 +31,12 @@ footer a { text-decoration: none; }
 
 [hidden] { display: none !important; }
 .suchleiste { margin: 0 0 20px; }
-.suche { display: block; width: 100%; margin: 0; padding: 14px 16px; background: #000; color: #e4e2e0; border: 1px solid #4a4948; border-radius: 0; -webkit-appearance: none; appearance: none; font-family: "Doto", ui-monospace, monospace; font-weight: 700; font-size: 20px; letter-spacing: 0.02em; }
+.suche { display: block; width: 100%; margin: 0; padding: 14px 16px; background: #000; color: #e4e2e0; border: 1px dotted #4a4948; border-radius: 0; -webkit-appearance: none; appearance: none; font-family: "Doto", ui-monospace, monospace; font-weight: 700; font-size: 20px; letter-spacing: 0.02em; }
 .suche::placeholder { color: #a3a19e; opacity: 1; }
-.suche:focus { outline: 2px solid #e4e2e0; outline-offset: 2px; }
 .hinweis { margin: 10px 0 0; min-height: 0; color: #a3a19e; font-size: 15px; }
 .posts .snippet { grid-column: 2; margin: 0; color: #a3a19e; font-size: 15px; line-height: 1.5; }
 
 .posts .snippet mark { background: none; color: #fff; text-decoration: underline; text-underline-offset: 3px; }
 .hinweis:empty { display: none; }
+
+.suche:focus { outline: none; border-style: solid; border-color: #e4e2e0; }
