@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Commodore ruft zurück"
+date: 2026-12-16 12:00:00 +0100
 ---
 
 Commodore, bekannt vom C64, bringt ein Klapphandy: das Callback 8020. Es läuft mit Sailfish OS und sperrt Browser und Social Media.
