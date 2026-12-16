@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Gin, aber wahr"
+date: 2026-12-16 11:00:00 +0100
 ---
 
 Vier Gin-Geschichten, mit denen man an der Bar gut dasteht. Alle mit Quelle, zum Nachlesen.
