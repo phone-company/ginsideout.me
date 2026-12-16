@@ -47,4 +47,4 @@ figcaption { margin-top: 8px; color: #a3a19e; font-size: 14px; line-height: 1.5;
 
 .tagline { margin: -40px 0 28px; color: #a3a19e; font-family: "Doto", ui-monospace, monospace; font-weight: 700; letter-spacing: 0.02em; font-size: 20px; line-height: 1.35; text-align: center; }
 .tagline + .tagline2 { margin-top: -22px; }
-.tagline2 { margin: 0 0 28px; color: #7d7b79; font-size: 14px; line-height: 1.4; text-align: center; }
+.tagline2 { margin: 0 0 28px; color: #a3a19e; font-family: "Doto", ui-monospace, monospace; font-weight: 700; letter-spacing: 0.02em; font-size: 16px; line-height: 1.4; text-align: center; }
