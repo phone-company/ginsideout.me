@@ -5,6 +5,11 @@ title: "Enough Phone: Klein ist genug"
 
 Die meisten Smartphones sind groß geworden. Das Enough Phone geht den anderen Weg: ein Android-Handy mit 5,3 Zoll, das ungefähr so groß ist wie das iPhone 13 mini. Der Akku lässt sich wechseln, und wer will, nutzt statt Android eine abgespeckte Oberfläche. Stand 16.12.2026 ist es noch nicht lieferbar.
 
+<figure>
+<img src="/assets/bilder/enough-phone-rueckseite.jpg" alt="Die schwarze Rückseite des Enough Phone mit einer Kamera, Blitz und dem Schriftzug enough, vor blauem Himmel" width="700" height="466">
+<figcaption>Die Rückseite des Enough Phone mit der verschraubten Abdeckung. Bild: Enough (Herstellerseite)</figcaption>
+</figure>
+
 ## Das Handy
 
 Hinter dem Handy steht ein kleines Start-up namens Enough. Das Gerät misst laut Hersteller 133 × 64 mm und ist knapp 12 mm dick, also deutlich dicker als ein iPhone 13 mini. Das Display ist ein 5,3-Zoll-LCD mit 1520 × 720 Pixeln. Die Rückseite ist verschraubt statt verklebt, daher lässt sich der Akku selbst tauschen. Auf der Rückseite sitzt eine einzelne Kamera.
