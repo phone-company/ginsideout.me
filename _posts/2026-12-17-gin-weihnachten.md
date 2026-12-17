@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Gin unterm Tannenbaum"
+date: 2026-12-17 15:00:00 +0100
 ---
 
 Vier Gin-Rezepte für die Weihnachtszeit: zwei schnelle Longdrinks, ein heißer Glüh-Gin und ein Gin zum Selbstansetzen, der sich auch verschenken lässt. Mengen und Zutaten stammen aus den verlinkten Rezepten.
