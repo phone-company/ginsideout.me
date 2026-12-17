@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Clicks bringt die Tasten zurück"
+date: 2026-12-17 11:00:00 +0100
 ---
 
 Clicks aus London ist bekannt für Tastaturen, die man ans iPhone hängt. Dazu gibt es von der Firma ein eigenes Telefon: den Communicator, ein Android-Handy mit echter Tastatur unter dem Bildschirm.
