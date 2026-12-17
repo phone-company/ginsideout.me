@@ -6,3 +6,5 @@ timezone: Europe/Berlin
 permalink: /:year/:month/:title/
 exclude:
   - README.md
+
+startseite_anzahl: 30

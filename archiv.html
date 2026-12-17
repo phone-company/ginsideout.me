@@ -1,0 +1,34 @@
+---
+layout: page
+title: Archiv
+permalink: /archiv/
+---
+{% assign monate = "Januar,Februar,März,April,Mai,Juni,Juli,August,September,Oktober,November,Dezember" | split: "," %}
+{% if site.posts.size > site.startseite_anzahl %}
+<div class="archiv">
+{% assign cur = "" %}
+{% for post in site.posts offset: site.startseite_anzahl %}
+{% assign m = post.date | date: "%Y-%m" %}
+{% if m != cur %}
+{% unless forloop.first %}</ul></details>{% endunless %}
+{% assign n = 0 %}
+{% for q in site.posts offset: site.startseite_anzahl %}{% assign qm = q.date | date: "%Y-%m" %}{% if qm == m %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}
+{% assign mi = post.date | date: "%-m" | minus: 1 %}
+<details class="monat">
+<summary><span class="monatsname">{{ monate[mi] }} {{ post.date | date: "%Y" }}</span><span class="anzahl">{{ n }}</span></summary>
+<ul class="posts">
+{% assign cur = m %}
+{% endif %}
+  <li>
+    <a href="{{ post.url | relative_url }}">
+      <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%d.%m.%Y' }}</time>
+      <span>{{ post.title }}</span>
+    </a>
+  </li>
+{% if forloop.last %}</ul></details>{% endif %}
+{% endfor %}
+</div>
+{% else %}
+<p>Noch keine älteren Beiträge.</p>
+{% endif %}
+<p class="back"><a href="{{ '/' | relative_url }}">← Alle neuen Beiträge</a></p>

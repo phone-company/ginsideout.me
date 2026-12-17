@@ -50,7 +50,7 @@ figcaption { margin-top: 8px; color: #a3a19e; font-size: 14px; line-height: 1.5;
 .tagline2 { margin: 0 0 28px; color: #a3a19e; font-family: "Doto", ui-monospace, monospace; font-weight: 700; letter-spacing: 0.02em; font-size: 16px; line-height: 1.4; text-align: center; }
 
 .monat { border-top: 1px dotted #4a4948; }
-#liste .monat:last-child { border-bottom: 1px dotted #4a4948; }
+.archiv .monat:last-child { border-bottom: 1px dotted #4a4948; }
 .monat summary { display: flex; align-items: baseline; gap: 14px; padding: 18px 0; cursor: pointer; list-style: none; font-family: "Doto", ui-monospace, monospace; font-weight: 700; letter-spacing: 0.02em; font-size: 22px; line-height: 1.3; }
 .monat summary::-webkit-details-marker { display: none; }
 .monat summary::before { content: "+"; width: 0.8em; color: #a3a19e; }
@@ -58,3 +58,4 @@ figcaption { margin-top: 8px; color: #a3a19e; font-size: 14px; line-height: 1.5;
 .monat .anzahl { margin-left: auto; color: #a3a19e; font-size: 18px; }
 .monat summary:focus-visible { outline: 1px dotted #e4e2e0; outline-offset: 4px; }
 .monat .posts li:first-child { border-top: 0; }
+.mehr { margin: 28px 0 0; text-align: center; font-family: "Doto", ui-monospace, monospace; font-weight: 700; letter-spacing: 0.02em; font-size: 20px; }

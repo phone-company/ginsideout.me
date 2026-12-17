@@ -9,31 +9,20 @@ home: true
   <input type="search" id="suche" class="suche" placeholder="Suchen" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Beiträge durchsuchen" data-index="{{ '/search.json' | relative_url }}?v=20261215">
   <p id="hinweis" class="hinweis" aria-live="polite"></p>
 </div>
-{% assign monate = "Januar,Februar,März,April,Mai,Juni,Juli,August,September,Oktober,November,Dezember" | split: "," %}
-<div id="liste">
-{% assign cur = "" %}
-{% for post in site.posts %}
-{% assign m = post.date | date: "%Y-%m" %}
-{% if m != cur %}
-{% unless forloop.first %}</ul></details>{% endunless %}
-{% assign n = 0 %}
-{% for q in site.posts %}{% assign qm = q.date | date: "%Y-%m" %}{% if qm == m %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}
-{% assign mi = post.date | date: "%-m" | minus: 1 %}
-<details class="monat"{% if forloop.first %} open{% endif %}>
-<summary><span class="monatsname">{{ monate[mi] }} {{ post.date | date: "%Y" }}</span><span class="anzahl">{{ n }}</span></summary>
-<ul class="posts">
-{% assign cur = m %}
-{% endif %}
+<ul class="posts" id="liste">
+{% for post in site.posts limit: site.startseite_anzahl %}
   <li>
     <a href="{{ post.url | relative_url }}">
       <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%d.%m.%Y' }}</time>
       <span>{{ post.title }}</span>
     </a>
   </li>
-{% if forloop.last %}</ul></details>{% endif %}
 {% endfor %}
-</div>
+</ul>
 <ul class="posts" id="treffer" hidden></ul>
+{% if site.posts.size > site.startseite_anzahl %}
+<p class="mehr" id="mehr"><a href="{{ '/archiv/' | relative_url }}">Ältere Beiträge</a></p>
+{% endif %}
 {% else %}
 <p class="soon">Bald mehr.</p>
 {% endif %}
