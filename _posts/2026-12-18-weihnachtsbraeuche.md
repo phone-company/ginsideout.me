@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Weihnachten, aber anders"
+date: 2026-12-18 16:00:00 +0100
 ---
 
 Bücher unter dem Baum, ein Holzklotz, der Geschenke hergibt, und Rollschuhe auf dem Weg zur Messe: Fünf Weihnachtsbräuche aus fünf Ländern.
