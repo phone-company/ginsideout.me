@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Filmtipp: Kevin – Allein zu Haus"
+date: 2026-12-18 19:00:00 +0100
 ---
 
 Ein Filmtipp für die Weihnachtszeit: „Kevin – Allein zu Haus“ und die Fortsetzung „Kevin – Allein in New York“. Die Angaben stammen aus den verlinkten Quellen, Stand 18.12.2026. Der Abschnitt „Mein Eindruck“ ist meine eigene Meinung.
