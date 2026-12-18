@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Enough Phone: Klein ist genug"
+date: 2026-12-18 11:00:00 +0100
 ---
 
 Die meisten Smartphones sind groß geworden. Das Enough Phone geht den anderen Weg: ein Android-Handy mit 5,3 Zoll, das ungefähr so groß ist wie das iPhone 13 mini. Der Akku lässt sich wechseln, und wer will, nutzt statt Android eine abgespeckte Oberfläche. Stand 16.12.2026 ist es noch nicht lieferbar.
