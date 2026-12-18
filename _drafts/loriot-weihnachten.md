@@ -23,6 +23,8 @@ Laut der Folgenbeschreibung gehören zu dieser Folge das Adventsgedicht, Dicki, 
 
 ## Wo man ihn 2026 sehen kann
 
-Nach Inside Digital liegt die Folge in der ARD Mediathek, kostenlos und jederzeit abrufbar. Bei den Streaming-Diensten fehlt sie, weil dort keiner die Rechte an den Loriot-Folgen hält. Im Fernsehen läuft sie laut Inside Digital fast nur an Heiligabend. Prisma nennt am 24.12.2026 einen Termin von 18:35 bis 19:00 Uhr. Auf fernsehserien.de stehen für den 24.12. mehrere weitere Sendezeiten, außerdem eine am 26.12. um 11:20 Uhr. Die Sender dazu stehen dort und bei Prisma.
+Im Fernsehen läuft die Folge nach Inside Digital (Artikel vom 8.12.2026) am 24.12. um 13:00 Uhr im Ersten, um 18:35 Uhr im NDR, um 19:20 Uhr und um 22:45 Uhr im SWR sowie am 26.12. um 11:20 Uhr im WDR. Am 25.12. zeigt das Erste um 18:30 Uhr den Dokumentarfilm "Loriot 100", nicht die Weihnachtsfolge. Prisma führt den Termin am 24.12. um 18:35 Uhr ebenfalls.
+
+Zur ARD Mediathek schreibt Inside Digital, die Folge sei dort kostenlos abrufbar, und nennt den 20. November als Starttermin, ohne Jahr. Wie lange sie online bleibt, lässt der Artikel offen. Ob sie dort tatsächlich zu finden ist, lässt sich nur in der Mediathek selbst prüfen. Bei den Streaming-Diensten fehlt sie laut Inside Digital, weil dort keiner die Rechte an den Loriot-Folgen hält.
 
 [Inside Digital (2026)](https://www.inside-digital.de/ratgeber/weihnachten-bei-hoppenstedts-sendetermine-im-stream-tv-2026) · [Prisma](https://www.prisma.de/tv-programm/Loriot,58480772) · [fernsehserien.de](https://www.fernsehserien.de/loriot/sendetermine)
