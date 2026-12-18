@@ -1,0 +1,28 @@
+---
+layout: post
+title: "Loriot zu Weihnachten: Das Adventsgedicht und die Hoppenstedts"
+---
+
+Zu Weihnachten gehört für viele Loriot dazu. Zwei Dinge sind besonders bekannt: das Gedicht "Advent" und der Sketch "Weihnachten bei Hoppenstedts". Das Gedicht ist urheberrechtlich geschützt und steht deshalb nicht in diesem Beitrag. Hier geht es darum, was es ist und wo man es lesen, hören und sehen kann. Die Angaben stammen aus den verlinkten Quellen, Stand 18.12.2026.
+
+## Das Gedicht "Advent"
+
+Das Gedicht stammt nach einer Unterrichtsvorlage aus dem Jahr 1978 und besteht aus 50 Versen ohne Strophenaufteilung. Es beginnt wie ein klassisches Weihnachtsgedicht, mit Schnee, Sternen und einem Forsthaus im Wald. Dann beschreibt es einen Gattenmord am Nikolaustag. Die Vorlage nennt das eine ironische Brechung der Beschaulichkeit klassischer Weihnachtsgedichte, einen Traditionsbruch, und damit Satire statt bloßer Komik.
+
+Lesen kann man es in Büchern. Der Diogenes Verlag nennt das Adventsgedicht in seinem Band "Weihnachten mit Loriot" (2017), der außerdem mehr als 130 Zeichnungen zu Weihnachten enthält. Nach dem Katalogeintrag bei BookBrainz steht "Advent" im Band "Früher war mehr Lametta: Hinterhältige Weihnachtsgeschichten" (Diogenes, 2008) und in "Menschen, Tiere, Katastrophen" (Reclam, 2011). Diogenes ist laut Goethe-Institut der Verlag, bei dem Loriot alle seine Bücher veröffentlichte. Zum Hören gibt es das Gedicht auf Hörbuch-Ausgaben mit Loriots Werken, dort als eigener Titel von 2:44 Minuten.
+
+[Diogenes: Weihnachten mit Loriot](https://www.diogenes.ch/leser/titel/loriot/weihnachten-mit-loriot-9783257021479.html) · [School-Scout: Unterrichtsbausteine (Vorschau)](https://www.school-scout.de:443/vorschau/52954/advent-von-loriot-unterrichtsbausteine.pdf) · [BookBrainz](https://bookbrainz.org/work/37abda43-2cf1-4fa2-a437-034c8d2e0af1) · [Goethe-Institut](https://www.goethe.de/ins/ca/de/kul/lit/jld/25128541.html) · [Ex Libris: Loriot, Meisterwerke](https://www.exlibris.ch/de/buecher-buch/hoerbuch/loriot/loriot-meisterwerke/id/0602527840222/) · [Ex Libris: Loriot, Gesammelte Werke](https://www.exlibris.ch/de/buecher-buch/hoerbuch/loriot/loriot-gesammelte-werke/id/0602537088560/)
+
+## "Weihnachten bei Hoppenstedts"
+
+Der Sketch lief erstmals am 7. Dezember 1978. Ursprünglich hieß er laut Joyn "Weihnacht", den Namen "Weihnachten bei den Hoppenstedts" trägt er seit 1997. Die Fassung, die an den Feiertagen im Fernsehen kommt, ist nach der Schwäbischen Zeitung eine auf 25 Minuten gekürzte Überarbeitung der sechsten Folge der Serie "Loriot". Inside Digital nennt als weitere Bestandteile die Sketche "Im Spielzeugladen", "Vertreterkonferenz" und "Vertreterbesuch".
+
+Laut der Folgenbeschreibung gehören zu dieser Folge das Adventsgedicht, Dicki, der ein eigenes Gedicht aufsagt, und Opa Hoppenstedt mit seinem Satz über das Lametta. Dieser Satz wurde zum geflügelten Wort. Dicki spielte Katja Bogdanski.
+
+[TheTVDB: Folgenbeschreibung](https://thetvdb.com/series/255810-show/episodes/4489445) · [Schwäbische Zeitung](https://www.schwaebische.de/panorama/und-dann-machen-wirs-uns-gemuetlich-weihnachtsklassikergeschichten-165975) · [Inside Digital (2025)](https://www.inside-digital.de/ratgeber/weihnachten-bei-hoppenstedts-sendetermine-im-stream-tv-2025) · [Joyn](https://www.joyn.de/bts/themen/ard/heiligabend-klassiker-so-krass-hat-sich-dicki-aus-loriots-sketch-veraendert-46442) · [t-online](https://www.t-online.de/unterhaltung/stars/id_100278372/100-jahre-loriot-so-sieht-dicki-hoppenstedt-heute-aus-.html)
+
+## Wo man ihn 2026 sehen kann
+
+Nach Inside Digital liegt die Folge in der ARD Mediathek, kostenlos und jederzeit abrufbar. Bei den Streaming-Diensten fehlt sie, weil dort keiner die Rechte an den Loriot-Folgen hält. Im Fernsehen läuft sie laut Inside Digital fast nur an Heiligabend. Prisma nennt am 24.12.2026 einen Termin von 18:35 bis 19:00 Uhr. Auf fernsehserien.de stehen für den 24.12. mehrere weitere Sendezeiten, außerdem eine am 26.12. um 11:20 Uhr. Die Sender dazu stehen dort und bei Prisma.
+
+[Inside Digital (2026)](https://www.inside-digital.de/ratgeber/weihnachten-bei-hoppenstedts-sendetermine-im-stream-tv-2026) · [Prisma](https://www.prisma.de/tv-programm/Loriot,58480772) · [fernsehserien.de](https://www.fernsehserien.de/loriot/sendetermine)
