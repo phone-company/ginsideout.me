@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Vom Kerzenbrand zur Lichterkette"
+date: 2026-12-19 15:00:00 +0100
 ---
 
 Elektrisches Licht am Weihnachtsbaum gibt es seit 1882. Fünf Stationen von den ersten 80 Lampen bis zur LED-Kette, jeweils mit Quelle.
