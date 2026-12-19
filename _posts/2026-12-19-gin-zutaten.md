@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Gin-Zutaten erklärt"
+date: 2026-12-19 11:00:00 +0100
 ---
 
 Wacholder ist Pflicht, der Rest ist Rezeptsache. Ein paar Zutaten tauchen aber in vielen Gins auf. Was sie tun, jeweils mit Quelle.
