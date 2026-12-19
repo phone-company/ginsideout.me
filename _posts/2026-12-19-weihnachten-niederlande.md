@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Weihnachten in den Niederlanden"
+date: 2026-12-19 18:00:00 +0100
 ---
 
 Wie feiern unsere Nachbarn Weihnachten? In den Niederlanden läuft vieles anders als bei uns: Das große Schenkfest kommt früher, und Weihnachten selbst hat zwei Feiertage. Die Angaben stammen aus den verlinkten Quellen, Stand 18.12.2026.
