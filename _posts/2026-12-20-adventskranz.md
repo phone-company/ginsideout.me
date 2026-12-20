@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Als der Adventskranz noch ein Wagenrad war"
+date: 2026-12-20 15:00:00 +0100
 ---
 
 Am 4. Advent brennen alle vier Kerzen. Der erste Adventskranz hatte deutlich mehr.
