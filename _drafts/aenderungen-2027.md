@@ -84,4 +84,4 @@ Weitere Punkte für Familien, alle noch nicht abschließend festgelegt:
 
 ## Mehr zu 2027
 
-Die Feiertage und Brückentage des Jahres stehen im Beitrag [Brückentage und Feiertage 2027](/2026/12/30/brueckentage-2027/).
+Die Feiertage und Brückentage des Jahres stehen im Beitrag [Brückentage und Feiertage 2027](/2026/12/brueckentage-2027/).

@@ -41,7 +41,7 @@ Das BSI rät außerdem, die SIM-PIN und die Bildschirmsperre stets aktiviert zu 
 
 Bei den Berechtigungen empfiehlt Netzwelt, jede Anfrage einzeln zu prüfen. Nicht jede App braucht dauerhaft Kamera, Mikrofon, Standort, Kontakte oder Fotos. Benachrichtigungen schaltet man ebenfalls gezielt frei.
 
-Die DKB empfiehlt zusätzlich Hülle und Schutzfolie fürs Gerät. Wer dazu mehr wissen will: In einem eigenen Beitrag geht es um [GrapheneOS](/2026/12/26/smartphone-sicherheit-grapheneos/), ein Betriebssystem mit Schwerpunkt auf Sicherheit.
+Die DKB empfiehlt zusätzlich Hülle und Schutzfolie fürs Gerät. Wer dazu mehr wissen will: In einem eigenen Beitrag geht es um [GrapheneOS](/2026/12/smartphone-sicherheit-grapheneos/), ein Betriebssystem mit Schwerpunkt auf Sicherheit.
 
 [Netzwelt](https://www.netzwelt.de/news/254078-ersteinrichtung-smartphone-5-fehler-solltet-unbedingt-vermeiden.html) · [BSI: Sicher unterwegs (PDF)](https://epflicht.ulb.uni-bonn.de/download/pdf/528314) · [DKB](https://www.dkb.de/finanzwissen/neues-handy-einrichten-so-uebertraegst-du-deine-daten)
 

@@ -30,7 +30,7 @@ Der Rollmops muss nicht sein, sagt die Apotheken Umschau. Auch ein belegtes Voll
 
 ## Suppe aus den Resten
 
-Sind vom Silvester-Fondue Fleischreste übrig, lassen sie sich laut Berliner Kurier einfach in Brühe servieren. Auch Fleisch- oder Gemüsereste von den Feiertagen kann man mit klarer Brühe und Nudeln im Asiastyle servieren. Weitere Ideen für Reste stehen im Beitrag [Reste vom Festessen](/2026/12/27/reste-festessen/).
+Sind vom Silvester-Fondue Fleischreste übrig, lassen sie sich laut Berliner Kurier einfach in Brühe servieren. Auch Fleisch- oder Gemüsereste von den Feiertagen kann man mit klarer Brühe und Nudeln im Asiastyle servieren. Weitere Ideen für Reste stehen im Beitrag [Reste vom Festessen](/2026/12/reste-festessen/).
 
 [Berliner Kurier](https://www.berliner-kurier.de/article/gegen-dicken-silvester-brummschaedel-mit-diesen-kater-suppen-ins-neue-jahr-202680)
 

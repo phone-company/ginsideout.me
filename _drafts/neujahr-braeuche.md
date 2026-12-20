@@ -17,13 +17,13 @@ Im deutschen Fernsehen läuft das Konzert nach Angaben von fernsehserien.de seit
 
 Am 1. Januar gehen vielerorts Gruppen ins kalte Wasser. Laut einem Text auf pasch-net.de treffen sich dafür in Deutschland oft große Gruppen an Nord- und Ostsee sowie an vielen Seen und Flüssen. Karrierebibel nennt die Niederlande als besonders bekanntes Beispiel: Dort wagen sich am 1. Januar Tausende beim "Nieuwjaarsduik" ins Wasser, vor allem an der Nordseeküste. Auch Österreich nennt das Neujahrsschwimmen in eisigen Seen als Teil des Jahreswechsels.
 
-Zum Jahreswechsel in den Niederlanden passt auch der Beitrag [Oliebollen und Berliner](/2026/12/30/oliebollen-berliner/).
+Zum Jahreswechsel in den Niederlanden passt auch der Beitrag [Oliebollen und Berliner](/2026/12/oliebollen-berliner/).
 
 [PASCH-net](https://www.pasch-net.de/resources/files/pdf315/download_text-mit-bildern-und-worterklaerungen_silvester-und-neujahr.pdf) · [Karrierebibel](https://karrierebibel.de/zwischen-den-jahren) · [Österreich Werbung](https://www.austria.info/de/aktivitaeten/stadt-und-kultur/musikland-oesterreich/der-radetzky-marsch)
 
 ## Essen und Glück am Neujahrstag
 
-In den christlichen Regionen Europas wird am Neujahrstag laut einer Übersicht des Landes Salzburg Schweinefleisch gegessen. In Italien sollen Linsen Reichtum bringen, weil sie an Münzen erinnern. Wetter.de schreibt dazu, früher habe man sich zum Jahreswechsel Säckchen mit Linsen geschenkt, in der Hoffnung, dass sie sich in Geldstücke verwandeln. In Spanien isst man um Mitternacht zwölf Weintrauben, eine pro Glockenschlag. Warum das Schwein als Glücksbringer gilt, steht im Beitrag [Schwein gehabt](/2026/12/29/gluecksbringer/).
+In den christlichen Regionen Europas wird am Neujahrstag laut einer Übersicht des Landes Salzburg Schweinefleisch gegessen. In Italien sollen Linsen Reichtum bringen, weil sie an Münzen erinnern. Wetter.de schreibt dazu, früher habe man sich zum Jahreswechsel Säckchen mit Linsen geschenkt, in der Hoffnung, dass sie sich in Geldstücke verwandeln. In Spanien isst man um Mitternacht zwölf Weintrauben, eine pro Glockenschlag. Warum das Schwein als Glücksbringer gilt, steht im Beitrag [Schwein gehabt](/2026/12/gluecksbringer/).
 
 [Land Salzburg](https://www.salzburg.gv.at/kultur_/Documents/SLIVK/01.01._neujahr_neujahrstag.pdf) · [wetter.de](https://www.wetter.de/freizeit/rote-unterwaesche-12-weintrauben-oder-bleigiessen-woher-kommen-diese-silvesterbraeuche-id30181762.html) · [ZDFheute](https://www.zdfheute.de/panorama/silvester-traditionen-braeuche-europa-jahreswechsel-102.html)
 

@@ -13,7 +13,7 @@ Der Weihnachtsmann hat seinen Ursprung laut einem Beitrag des Friedrich Verlags 
 
 ## Von Sinterklaas zu Santa Claus
 
-Niederländische Auswanderer brachten den Sinterklaas nach Nordamerika, wo aus dem bärtigen alten Mann der Santa Claus wurde. Der amerikanisierte Name geht laut Dictionary.com auf den niederländischen Namen Sinterklaas zurück und stammt aus der Zeit um 1765 bis 1775. Mehr zu Sinterklaas steht im Beitrag [Weihnachten in den Niederlanden](/2026/12/19/weihnachten-niederlande/).
+Niederländische Auswanderer brachten den Sinterklaas nach Nordamerika, wo aus dem bärtigen alten Mann der Santa Claus wurde. Der amerikanisierte Name geht laut Dictionary.com auf den niederländischen Namen Sinterklaas zurück und stammt aus der Zeit um 1765 bis 1775. Mehr zu Sinterklaas steht im Beitrag [Weihnachten in den Niederlanden](/2026/12/weihnachten-niederlande/).
 
 Das Bild prägte im 19. Jahrhundert unter anderem der deutsche Auswanderer Thomas Nast. Nach Planet Wissen erfand er 1863 in den USA den "Santa Claus", eine Mischung aus deutschem Nikolaus, holländischem Sinterklaas und englischem Father Christmas, mit dickem Bauch und Pelzhaube. Die Stuttgarter Zeitung nennt außerdem einen Holzschnitt von Nast aus Harper's Weekly vom 1. Januar 1881. Der Weihnachtsmann vereint nach der Stuttgarter Zeitung Nikolaus- und Ruprecht-Elemente, und der Gabentag verschob sich auf die Heilige Nacht.
 

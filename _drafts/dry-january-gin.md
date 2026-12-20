@@ -34,6 +34,6 @@ Das sind Angaben der Hersteller und der Medien, kein Test.
 
 ## Mixen
 
-Am besten funktionieren zum Einstieg Mixgetränke, sagt Desiree Kleiner von Null Alkohol bei Visit Düsseldorf, etwa Aperol Spritz, Gin Tonic oder Cuba Libre. Lecker schlägt Mocktails wie einen Spritz vor, mit besonderem Tonic Water, frischen Kräutern, Zitrusschalen oder selbst gemachtem Sirup. Wie sich ein Gin Tonic mischen lässt, steht im Beitrag [Gin Tonic richtig mischen](/2026/12/25/gin-tonic-mischen/). Ein alkoholfreies Rezept enthalten die [Silvester-Drinks mit Gin](/2026/12/31/silvester-drinks/).
+Am besten funktionieren zum Einstieg Mixgetränke, sagt Desiree Kleiner von Null Alkohol bei Visit Düsseldorf, etwa Aperol Spritz, Gin Tonic oder Cuba Libre. Lecker schlägt Mocktails wie einen Spritz vor, mit besonderem Tonic Water, frischen Kräutern, Zitrusschalen oder selbst gemachtem Sirup. Wie sich ein Gin Tonic mischen lässt, steht im Beitrag [Gin Tonic richtig mischen](/2026/12/gin-tonic-mischen/). Ein alkoholfreies Rezept enthalten die [Silvester-Drinks mit Gin](/2026/12/silvester-drinks/).
 
 [Visit Düsseldorf](https://www.visitduesseldorf.de/storys/?p=10719) · [Lecker](https://www.lecker.de/dry-january-2026-mit-diesen-alkoholfreien-getraenken-und-mocktails-vermisst-du-nix-128268.html)

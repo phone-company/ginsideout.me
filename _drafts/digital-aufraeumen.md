@@ -3,7 +3,7 @@ layout: post
 title: "Digital aufräumen: Fotos und Dateien zwischen den Jahren"
 ---
 
-Zwischen den Jahren bleibt Zeit, Fotos und Dateien auszumisten. Die Tipps stammen aus den verlinkten Quellen, Stand 18.12.2026. Wer ein neues Handy bekommen hat, findet in der [Checkliste für die ersten Stunden](/2026/12/28/neues-handy-checkliste/) die Schritte für den Umzug der Daten.
+Zwischen den Jahren bleibt Zeit, Fotos und Dateien auszumisten. Die Tipps stammen aus den verlinkten Quellen, Stand 18.12.2026. Wer ein neues Handy bekommen hat, findet in der [Checkliste für die ersten Stunden](/2026/12/neues-handy-checkliste/) die Schritte für den Umzug der Daten.
 
 ## Zuerst sichern
 

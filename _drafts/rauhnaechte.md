@@ -33,6 +33,6 @@ Die Schwäbische schreibt, lange Zeit markierte Weihnachten den Beginn des neuen
 - **Räuchern:** In dieser Zeit wurde laut Berliner Kurier mit Kräutern geräuchert, um dunkle Geister und Dämonen zu vertreiben und gute Geister willkommen zu heißen.
 - **Wilde Jagd:** Wissen.de und Evangelisch.de bringen die Wilde Jagd mit den Rauhnächten in Verbindung.
 
-Weitere Beispiele für Glaube und Brauch zum Jahreswechsel stehen im Beitrag [Schwein gehabt: Glücksbringer und Orakel zum Jahreswechsel](/2026/12/29/gluecksbringer/).
+Weitere Beispiele für Glaube und Brauch zum Jahreswechsel stehen im Beitrag [Schwein gehabt: Glücksbringer und Orakel zum Jahreswechsel](/2026/12/gluecksbringer/).
 
 [Utopia](https://utopia.de/ratgeber/rauhnaechte-das-steckt-hinter-den-mystischen-naechten_479020/) · [Berliner Kurier](https://www.berliner-kurier.de/article/was-bedeutet-eigentlich-zwischen-den-jahren-128758) · [wissen.de](https://www.wissen.de/zwischen-den-jahren-rauhnaechte-und-lostage) · [Evangelisch.de](https://www.evangelisch.de/inhalte/97593/21-12-2009/raue-naechte-wenn-die-wilde-jagd-unterwegs-ist)

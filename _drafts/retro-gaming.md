@@ -13,7 +13,7 @@ Nach dem NES präsentierte Nintendo das Classic Mini SNES, und es folgten immer 
 
 ## Commodore 64
 
-Zum Heimcomputer gibt es auf dem Blog schon einen Beitrag: [Commodore Callback](/2026/12/16/commodore-callback/).
+Zum Heimcomputer gibt es auf dem Blog schon einen Beitrag: [Commodore Callback](/2026/12/commodore-callback/).
 
 Der C64 Mini hat 64 vorinstallierte Spiele. GamePro nennt als Pluspunkte, dass er optisch originalgetreu ist und sich weitere Spiele per USB-Stick aufspielen lassen. Als Minuspunkte nennt GamePro die schwache Qualität der Spiele und dass Klassiker fehlen. Als Spiele-Highlights führt die Redaktion Speedball, Summer Games II und Boulder Dash an.
 

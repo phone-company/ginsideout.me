@@ -3,7 +3,7 @@ layout: post
 title: "Oliebollen und Berliner: Warum wir zum Jahreswechsel Frittiertes essen"
 ---
 
-In den Niederlanden gehören Oliebollen zu Silvester, in Deutschland die Berliner. Beides ist frittierter Hefeteig, und bei beiden weiß niemand sicher, warum gerade zum Jahreswechsel. Hier ein Rezept für Oliebollen und ein Blick auf die Herkunft beider Bräuche. Die Angaben stammen aus den verlinkten Quellen, Stand 18.12.2026. Mehr zu den Niederlanden steht im Beitrag [Weihnachten in den Niederlanden](/2026/12/19/weihnachten-niederlande/).
+In den Niederlanden gehören Oliebollen zu Silvester, in Deutschland die Berliner. Beides ist frittierter Hefeteig, und bei beiden weiß niemand sicher, warum gerade zum Jahreswechsel. Hier ein Rezept für Oliebollen und ein Blick auf die Herkunft beider Bräuche. Die Angaben stammen aus den verlinkten Quellen, Stand 18.12.2026. Mehr zu den Niederlanden steht im Beitrag [Weihnachten in den Niederlanden](/2026/12/weihnachten-niederlande/).
 
 ## Oliebollen: das Rezept
 

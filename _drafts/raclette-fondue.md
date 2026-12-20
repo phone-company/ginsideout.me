@@ -34,4 +34,4 @@ Grillfürst empfiehlt außerdem lieber etwas Vielfalt als riesige Mengen von nur
 
 [t-online](https://www.t-online.de/leben/essen-und-trinken/id_71972662/fleischfondue-welches-fleisch-passt-und-wie-man-es-vorbereitet.html) · [Infranken](https://www.infranken.de/ratgeber/rezepte/fondue-mit-fleisch-damit-wird-dein-silvester-abend-lecker-und-gesellig-art-5609031) · [Speisekarte.de](https://www.speisekarte.de/blog/?p=53476) · [Web.de](https://web.de/magazine/ratgeber/essen-trinken/fondue-rezept-ideen-silvester-festmahl-36455224)
 
-Zum Anstoßen passen die [Silvester-Drinks mit Gin](/2026/12/31/silvester-drinks/).
+Zum Anstoßen passen die [Silvester-Drinks mit Gin](/2026/12/silvester-drinks/).

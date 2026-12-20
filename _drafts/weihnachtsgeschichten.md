@@ -3,7 +3,7 @@ layout: post
 title: "Weihnachtsgeschichten, die man kennen sollte"
 ---
 
-Zum Vorlesen am Heiligabend oder zum Lesen auf dem Sofa: eine Auswahl klassischer Weihnachtsgeschichten, nach den verlinkten Quellen, Stand 18.12.2026. Mehr zum Hören gibt es im Beitrag [Hörspiele, die man gehört haben muss](/2026/12/24/hoerspiel-klassiker/), mehr zum Lachen in [Loriot zu Weihnachten](/2026/12/23/loriot-weihnachten/).
+Zum Vorlesen am Heiligabend oder zum Lesen auf dem Sofa: eine Auswahl klassischer Weihnachtsgeschichten, nach den verlinkten Quellen, Stand 18.12.2026. Mehr zum Hören gibt es im Beitrag [Hörspiele, die man gehört haben muss](/2026/12/hoerspiel-klassiker/), mehr zum Lachen in [Loriot zu Weihnachten](/2026/12/loriot-weihnachten/).
 
 ## Charles Dickens: Weihnachtslied
 
