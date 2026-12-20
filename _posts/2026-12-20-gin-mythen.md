@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Fünf Gin-Mythen im Check"
+date: 2026-12-20 11:00:00 +0100
 ---
 
 Was man über Gin zu wissen glaubt, stimmt nicht immer. Fünf Mythen, jeweils mit Quelle.
