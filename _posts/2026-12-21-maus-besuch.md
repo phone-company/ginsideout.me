@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Die Maus, die keinen Besuch haben wollte"
+date: 2026-12-21 11:00:00 +0100
 ---
 
 Es war einmal eine kleine Maus namens Mimi, die ganz allein in einem gemütlichen Bau unter einer alten Eiche wohnte. Ihr Zuhause war warm, voller Decken und Bücher, und sie liebte es, in aller Ruhe Tee zu trinken und Käsebrot zu essen – ganz ohne Gesellschaft.
