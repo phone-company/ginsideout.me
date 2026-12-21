@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Last-Minute-Plätzchen: Drei Rezepte für die letzten Tage"
+date: 2026-12-21 15:00:00 +0100
 ---
 
 Die Keksdose ist leer, und Weihnachten steht vor der Tür? Hier sind drei Rezepte, die ohne Spezialwerkzeug auskommen: Kokosmakronen, Haferkekse ohne Backofen und klassische Butterplätzchen. Mengen und Zeiten stammen aus den verlinkten Rezepten, Stand 18.12.2026. Die Schritte sind in eigenen Worten zusammengefasst.
