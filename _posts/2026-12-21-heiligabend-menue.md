@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Heiligabend-Menü ohne Stress: Drei Gänge, wenig Aufwand"
+date: 2026-12-21 18:00:00 +0100
 ---
 
 An Heiligabend will kaum jemand stundenlang in der Küche stehen. Laut einer Umfrage von kaufDA essen 31 Prozent Kartoffelsalat mit Würstchen, 23 Prozent Gans, Ente oder Braten. Eine Statista-Umfrage kommt auf 36 Prozent für Kartoffelsalat mit Würstchen. Deshalb steht der Klassiker auch hier im Mittelpunkt, mit einer Kürbissuppe davor und einem Bratapfel danach. Die Angaben stammen aus den verlinkten Quellen, Stand 18.12.2026. Die Schritte sind in eigenen Worten zusammengefasst.
