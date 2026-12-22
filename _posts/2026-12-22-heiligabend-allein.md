@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Heiligabend allein?"
+date: 2026-12-22 11:00:00 +0100
 ---
 
 Nicht überall sitzt am 24. Dezember eine Familie am Tisch. Hier steht, wo man reden kann, wo man Gesellschaft finden kann und was Fachleute für einen Abend zu Hause raten. Die Angaben stammen aus den verlinkten Quellen, Stand 17.12.2026. Öffnungszeiten können sich ändern.
