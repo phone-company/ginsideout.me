@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Der Weihnachtsmann: Woher er kommt und was an den Mythen dran ist"
+date: 2026-12-22 18:00:00 +0100
 ---
 
 Roter Mantel, weißer Bart, Schlitten: Jeder kennt ihn. Woher die Figur kommt und ob Coca-Cola sie erfunden hat, steht hier, nach den verlinkten Quellen, Stand 18.12.2026.
