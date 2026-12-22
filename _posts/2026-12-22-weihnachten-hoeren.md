@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Weihnachten zum Anhören"
+date: 2026-12-22 15:00:00 +0100
 ---
 
 Musik, Hörspiele und Podcasts für die Feiertage. Die Beschreibungen stammen aus den verlinkten Quellen, angehört ist davon nichts. Stand der Angaben: 17.12.2026.
