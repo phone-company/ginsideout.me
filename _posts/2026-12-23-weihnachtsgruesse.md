@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Frohe Weihnachten in 22 Sprachen"
+date: 2026-12-23 18:00:00 +0100
 ---
 
 Ein Weihnachtsgruß in der Sprache des Gegenübers kommt gut an. Hier steht, wie man "Frohe Weihnachten" in 22 Sprachen schreibt, nach den verlinkten Quellen, Stand 18.12.2026. Manche Sprachen kennen mehrere Formen. Die Aussprache hängt von der Sprache ab und steht hier nicht.
