@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Weihnachten zum Anschauen"
+date: 2026-12-23 11:00:00 +0100
 ---
 
 Filme für die Familie und für den Abend allein, dazu ein Blick in den Fernsehplan und einer in den Himmel. Die Angaben stammen aus den verlinkten Quellen, gesehen ist davon nichts. Streamingangebote wechseln, die Anbieter stehen deshalb jeweils mit dem Stand der Quelle.
