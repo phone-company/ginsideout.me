@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Loriot zu Weihnachten: Das Adventsgedicht und die Hoppenstedts"
+date: 2026-12-23 15:00:00 +0100
 ---
 
 Zu Weihnachten gehört für viele Loriot dazu. Zwei Dinge sind besonders bekannt: das Gedicht "Advent" und der Sketch "Weihnachten bei Hoppenstedts". Das Gedicht ist urheberrechtlich geschützt und steht deshalb nicht in diesem Beitrag. Hier geht es darum, was es ist und wo man es lesen, hören und sehen kann. Die Angaben stammen aus den verlinkten Quellen, Stand 18.12.2026.
