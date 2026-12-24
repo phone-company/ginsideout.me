@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Hörspiele, die man gehört haben muss: Eine Auswahl"
+date: 2026-12-24 15:00:00 +0100
 ---
 
 Ein Hörspiel läuft im Kopf wie ein Film, und manche Serien begleiten Menschen ein Leben lang. Dies ist eine Auswahl, keine Rangliste: sechs Serien, die in dieser Runde nicht fehlen dürfen, und danach einige weitere. Die Folgenzahlen stammen aus den verlinkten Quellen, Stand 18.12.2026, und ändern sich mit jeder neuen Folge.
