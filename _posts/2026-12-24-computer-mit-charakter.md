@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Macintosh, Atari ST, Amiga: Drei Computer, drei Wege"
+date: 2026-12-24 10:00:00 +0100
 ---
 
 Mitte der 1980er-Jahre standen mehrere Computer mit dem gleichen Prozessor nebeneinander und waren doch ganz verschieden. Drei davon im Überblick, am Ende kurz der C64. Von Commodore gibt es auf dem Blog außerdem den Beitrag [Commodore ruft zurück](/2026/12/commodore-callback/) über das neue Klapphandy.
