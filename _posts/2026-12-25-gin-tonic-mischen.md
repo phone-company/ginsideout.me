@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Gin Tonic richtig mischen: Verhältnis, Eis und Garnitur"
+date: 2026-12-25 11:00:00 +0100
 ---
 
 Zwei Zutaten, und trotzdem lässt sich viel falsch machen. Was die verlinkten Quellen zum Gin Tonic sagen, Stand 18.12.2026.
