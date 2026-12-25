@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Handyfotos bei Familienfeiern: Tipps für gelungene Bilder"
+date: 2026-12-25 18:00:00 +0100
 ---
 
 An den Feiertagen kommt die Familie zusammen, und das Handy ist immer dabei. Die Tipps stammen aus den verlinkten Quellen, Stand 18.12.2026. Nicht jedes Handy kann alles: Manche Funktionen, etwa der Nachtmodus, gibt es nicht auf jedem Gerät.
