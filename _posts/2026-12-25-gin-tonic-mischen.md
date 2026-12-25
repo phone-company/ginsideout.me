@@ -44,4 +44,4 @@ Die Faustregel von Der Standard: Wer bei Tonic und Dekoration mit den Botanicals
 
 ## Und ohne Alkohol?
 
-Wer am Feiertag keinen Alkohol möchte, findet im Beitrag [Silvester-Drinks mit Gin](/2026/12/silvester-drinks/) einen alkoholfreien Zitronen-Spritzer.
+Wer am Feiertag keinen Alkohol möchte, findet ab dem 31.12. im Beitrag Silvester-Drinks mit Gin einen alkoholfreien Zitronen-Spritzer.
