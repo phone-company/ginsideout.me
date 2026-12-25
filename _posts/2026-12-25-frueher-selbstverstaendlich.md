@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Weißt du noch? Dinge, die früher selbstverständlich waren"
+date: 2026-12-25 15:00:00 +0100
 ---
 
 Manches verschwindet nicht mit einem Knall. Es wird einfach irgendwann nicht mehr gebraucht. Sechs Dinge, mit ein paar Zahlen dazu.
