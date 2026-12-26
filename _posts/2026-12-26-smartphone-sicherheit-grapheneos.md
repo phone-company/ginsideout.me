@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Smartphone-Sicherheit, Teil 1: GrapheneOS"
+date: 2026-12-26 11:00:00 +0100
 ---
 
 Auftakt einer kleinen Serie über Smartphone-Sicherheit. Den Anfang macht das Betriebssystem, denn es legt die Grundlage für alles Weitere. Danach folgen alternative App-Stores und Alternativen zu gängigen Apps. Die Fakten stammen aus den verlinkten Quellen, Stand 18.12.2026. Der Abschnitt „Mein Eindruck“ ist meine eigene Erfahrung.
