@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Spiele für die Feiertage: Klassiker, Preisträger und Neuheiten"
+date: 2026-12-26 18:00:00 +0100
 ---
 
 Zwischen Bescherung und Neujahr bleibt Zeit für den Spieltisch. Eine Auswahl aus den verlinkten Quellen, Stand 18.12.2026.
