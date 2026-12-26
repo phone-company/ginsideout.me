@@ -37,8 +37,8 @@ Die dpa-Auswahl nennt sieben Spiele, hier mit den Angaben der Quelle:
 
 [Leinetal24](https://www.leinetal24.de/leben/sieben-spiele-highlights-als-geschenktipps-fuer-weihnachten-zr-94625725.html)
 
-## Worauf es an Heiligabend ankommt
+## Worauf es an Weihnachten ankommt
 
-Galaxus nennt als Kriterien für Heiligabend: Das Spiel muss leicht zu lernen sein und über Generationen hinweg funktionieren, damit es alle an einen Tisch bringt.
+Galaxus nennt als Kriterien für Weihnachten: Das Spiel muss leicht zu lernen sein und über Generationen hinweg funktionieren, damit es alle an einen Tisch bringt.
 
 [Galaxus](https://www.galaxus.at/de/page/auspacken-und-loslegen-familienspiele-fuer-den-heiligabend-40764)
