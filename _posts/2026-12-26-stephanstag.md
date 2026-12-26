@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Der 26. Dezember: Stephanstag und zweiter Weihnachtsfeiertag"
+date: 2026-12-26 15:00:00 +0100
 ---
 
 Der zweite Weihnachtsfeiertag ist mehr als ein Besuchstag. Was dahintersteckt, steht hier nach den verlinkten Quellen, Stand 18.12.2026.
