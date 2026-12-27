@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Reste vom Festessen: Was aus Gans, Klößen und Rotkohl wird"
+date: 2026-12-27 15:00:00 +0100
 ---
 
 Nach den Feiertagen bleibt oft etwas vom Festessen übrig, und mancher hat auf Klöße und Rotkohl erst einmal keine Lust mehr. Hier sind Ideen, wie aus den Resten etwas Neues wird, dazu ein paar Hinweise zum sicheren Aufbewahren und Aufwärmen. Die Angaben stammen aus den verlinkten Quellen, Stand 18.12.2026.
