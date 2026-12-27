@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Das war so nicht geplant: Fünf Zufälle, die Geschichte schrieben"
+date: 2026-12-27 11:00:00 +0100
 ---
 
 Nicht jede große Entdeckung beginnt mit einem genialen Plan. Manchmal geht etwas schief, manchmal bleibt ein Experiment hinter den Erwartungen zurück, und manchmal bemerkt jemand etwas, das eigentlich gar nicht passieren sollte. Fünf Beispiele.
