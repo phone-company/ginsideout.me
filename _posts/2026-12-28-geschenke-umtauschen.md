@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Geschenke umtauschen: Was wirklich gilt"
+date: 2026-12-28 15:00:00 +0100
 ---
 
 Das Geschenk passt nicht, gefällt nicht oder ist defekt. Was Beschenkte dann tun können, steht hier nach den Angaben der Verbraucherzentrale, Stand 18.12.2026.
