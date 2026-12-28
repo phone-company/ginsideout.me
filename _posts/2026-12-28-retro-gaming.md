@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Retro-Gaming: Mini-Konsolen und was sie können"
+date: 2026-12-28 18:00:00 +0100
 ---
 
 Alte Spiele auf neuer Hardware: Mini-Konsolen holen Heimcomputer und Konsolen von früher zurück ins Wohnzimmer. Nach den verlinkten Quellen, Stand 18.12.2026. Preise stehen nicht dabei, weil die Quellen aus verschiedenen Jahren stammen.
