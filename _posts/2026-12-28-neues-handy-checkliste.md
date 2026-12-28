@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Neues Handy unterm Baum: Checkliste für die ersten Stunden"
+date: 2026-12-28 11:00:00 +0100
 ---
 
 Wer ein neues Smartphone bekommen hat, richtet es meist in wenigen Minuten ein. Die wichtigen Dinge stecken in den Details. Diese Checkliste fasst zusammen, was Hersteller, Verbraucherzentralen und Fachmedien empfehlen, Stand 18.12.2026. Wo die Quellen anders gewichten, steht das dabei.
