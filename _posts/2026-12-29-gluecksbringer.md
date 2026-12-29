@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Schwein gehabt: Glücksbringer und Orakel zum Jahreswechsel"
+date: 2026-12-29 11:00:00 +0100
 ---
 
 Zum Jahreswechsel stapeln sich in den Läden Glücksschweine, Schornsteinfeger und Kleeblätter. Woher kommen sie, und was ist aus dem Bleigießen geworden? Die Angaben stammen aus den verlinkten Quellen, Stand 18.12.2026. Bei der Herkunft der Symbole gibt es oft mehrere Erklärungen, und die Quellen sind sich nicht immer einig.
