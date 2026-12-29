@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Die Rauhnächte: Zwölf Nächte zwischen den Jahren"
+date: 2026-12-29 15:00:00 +0100
 ---
 
 Zwischen Weihnachten und Dreikönig liegen die Rauhnächte. Was man über sie sagt und wo die Quellen auseinandergehen, steht hier, Stand 18.12.2026. Vieles davon ist Volksglaube und Brauchtum. Belegen lässt sich das meiste nicht.
