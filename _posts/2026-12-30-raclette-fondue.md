@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Raclette und Fondue zu Silvester: Mengen und Tipps"
+date: 2026-12-30 15:00:00 +0100
 ---
 
 Raclette ist zwischen den Jahren eine beliebte Tradition, Fondue ebenso. Wie viel pro Person auf den Tisch kommt, steht hier nach den verlinkten Quellen, Stand 18.12.2026. Die Quellen nennen unterschiedliche Spannen, deshalb sind es Richtwerte, keine feste Regel.
