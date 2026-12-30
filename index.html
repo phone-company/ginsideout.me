@@ -10,7 +10,17 @@ home: true
   <p id="hinweis" class="hinweis" aria-live="polite"></p>
 </div>
 <ul class="posts" id="liste">
+{% assign angeheftet = site.posts | where: "angeheftet", true %}
+{% for post in angeheftet %}
+  <li>
+    <a href="{{ post.url | relative_url }}">
+      <span class="pin">Angeheftet</span>
+      <span>{{ post.title }}</span>
+    </a>
+  </li>
+{% endfor %}
 {% for post in site.posts limit: site.startseite_anzahl %}
+  {% if post.angeheftet %}{% continue %}{% endif %}
   <li>
     <a href="{{ post.url | relative_url }}">
       <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%d.%m.%Y' }}</time>

@@ -2,6 +2,7 @@
 layout: post
 title: "Mein Buch: „Mein Alltag mit GrapheneOS“"
 date: 2026-12-30 15:15:00 +0100
+angeheftet: true
 ---
 
 <img src="/assets/bilder/buch-grapheneos.png" alt="Das Buchcover von Mein Alltag mit GrapheneOS, Untertitel: Das Smartphone, das dir wirklich gehört, daneben der Hinweis zur Vorbestellung, E-Book für 12,99 Euro, erscheint am 29. März 2027" width="1200" height="630">
