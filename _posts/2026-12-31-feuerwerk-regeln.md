@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Silvesterfeuerwerk: Regeln, Verbotszonen und Alternativen"
+date: 2026-12-31 18:00:00 +0100
 ---
 
 Was gilt für Böller und Raketen, und was lässt sich stattdessen machen? Die Angaben stammen aus den verlinkten Quellen, zum Teil aus dem Vorjahr. Stand 18.12.2026. Wer Feuerwerk zünden will, sollte die Regeln der eigenen Gemeinde prüfen. Gemeinden können laut EVZ zusätzliche Verbote, Zonen oder Abstandsregeln festlegen.
