@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Dinner for One: Warum der Sketch jedes Silvester läuft"
+date: 2026-12-31 15:00:00 +0100
 ---
 
 Ein englischer Sketch von rund 18 Minuten, in Schwarz-Weiß und ohne Synchronisation, läuft in Deutschland seit Jahrzehnten an jedem Silvester. In Großbritannien kennt ihn kaum jemand. Wie kam es dazu?
