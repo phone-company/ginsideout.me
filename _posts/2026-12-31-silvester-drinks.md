@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Silvester-Drinks mit Gin: Drei Rezepte zum Anstoßen"
+date: 2026-12-31 11:00:00 +0100
 ---
 
 Zum Jahreswechsel darf es prickeln. Hier sind drei Drinks mit Gin und Sprudel, dazu eine Variante ohne Alkohol. Mengen und Zutaten stammen aus den verlinkten Rezepten und weichen zum Teil voneinander ab.
