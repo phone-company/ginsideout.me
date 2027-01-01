@@ -4,6 +4,8 @@ title: "Das Zählwerk: Wie viele Menschen lesen diesen Blog?"
 date: 2027-01-01 16:21:00 +0100
 ---
 
+<img src="/assets/bilder/zaehlwerk.png" alt="Schwarzes Bild mit dem Wort Zählwerk in Punktschrift und einem Pixel-Balkendiagramm, darüber die Frage, wie viele Menschen diesen Blog lesen" width="1280" height="720">
+
 Am 1.1.2027 hat dieser Blog ein Zählwerk bekommen. Ich wollte wissen, wie viele Menschen die Seiten lesen. Hier steht, was eingebaut wurde, was gezählt wird und was das für die Seite bedeutet. Die Angaben zum Dienst stammen aus den verlinkten Quellen.
 
 ## Was wurde eingebaut?
