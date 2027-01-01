@@ -8,6 +8,11 @@ header { padding-top: 32px; }
 .gruss { display: flex; align-items: flex-end; gap: 14px; margin: 0 0 10px; }
 .gruss span { font-family: "Doto", ui-monospace, monospace; font-weight: 700; letter-spacing: 0.02em; font-size: 22px; line-height: 1; color: #e4e2e0; padding-bottom: 6px; }
 .feuerwerk { display: block; width: 144px; height: auto; }
+.doodle { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 8px 14px; margin: 0 0 10px; text-decoration: none; }
+.doodle img { display: block; height: auto; max-width: 100%; }
+.doodle span { font-family: "Doto", ui-monospace, monospace; font-weight: 700; letter-spacing: 0.02em; font-size: 22px; line-height: 1; color: #e4e2e0; padding-bottom: 6px; flex: 1 1 0; min-width: 0; }
+.doodle.unten span { flex: 1 1 100%; padding-bottom: 0; }
+a.doodle:hover span { color: #fff; }
 .logo { display: block; width: 260px; max-width: 100%; }
 .logo img { display: block; width: 100%; height: auto; }
 .home header { padding-top: clamp(24px, 6vh, 80px); }
