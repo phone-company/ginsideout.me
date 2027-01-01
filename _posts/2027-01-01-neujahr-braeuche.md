@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Neujahr: Konzert, kaltes Wasser und gute Vorsätze"
+date: 2027-01-01 10:00:00 +0100
 ---
 
 Der 1. Januar ist ein ruhiger Tag. Dafür gibt es ein paar feste Bräuche, die den Neujahrstag prägen: Musik aus Wien, der Sprung ins kalte Wasser und die Vorsätze fürs neue Jahr. Die Angaben stammen aus den verlinkten Quellen, Stand 18.12.2026.
