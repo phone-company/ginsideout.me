@@ -8,9 +8,13 @@ permalink: /datenschutz/
 
 Andree Wijchers, Anschrift und Kontakt siehe Impressum.
 
-## Keine Cookies, kein Tracking
+## Keine Cookies
 
-Diese Seite setzt keine Cookies, verwendet keine Analysewerkzeuge und lädt keine Inhalte von anderen Anbietern nach. Auch die Schrift liegt auf der Seite selbst.
+Diese Seite setzt keine Cookies. Auch die Schrift liegt auf der Seite selbst.
+
+## Reichweitenmessung mit GoatCounter
+
+Um zu sehen, wie viele Menschen den Blog lesen, zählt diese Seite Aufrufe mit [GoatCounter](https://www.goatcounter.com). Nach Angaben des Anbieters verfolgt der Dienst Besucher nicht mit eindeutigen Kennungen und arbeitet ohne Cookies. Beim Aufruf einer Seite lädt dein Browser ein kleines Skript von gc.zgo.at und sendet den Seitenaufruf an ginsideout.goatcounter.com. Dabei erhält der Anbieter technisch bedingt deine IP-Adresse. Ausgewertet werden laut Anbieter unter anderem die aufgerufene Seite, die Herkunftsseite, Browser, Bildschirmgröße und der ungefähre Standort. Ich sehe nur zusammengefasste Zahlen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO, mein berechtigtes Interesse an der Reichweitenmessung. Einzelheiten stehen in der [Datenschutzerklärung von GoatCounter](https://www.goatcounter.com/privacy).
 
 ## Suche
 
