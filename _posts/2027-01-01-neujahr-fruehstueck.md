@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Neujahrsmorgen: Das Frühstück nach Silvester"
+date: 2027-01-01 09:00:00 +0100
 ---
 
 Der Morgen nach Silvester fällt manchmal kurz oder schwer aus. Was die verlinkten Quellen fürs Frühstück empfehlen, steht hier, Stand 18.12.2026. Das sind Hausmittel und Ernährungstipps, keine ärztliche Beratung.
