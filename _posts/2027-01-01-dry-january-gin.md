@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Dry January: Gin ohne Alkohol, geht das?"
+date: 2027-01-01 15:00:00 +0100
 ---
 
 Im Januar verzichten manche einen Monat lang auf Alkohol. Wie alkoholfreier Gin gemacht wird und was die Quellen dazu sagen, steht hier, Stand 18.12.2026.
