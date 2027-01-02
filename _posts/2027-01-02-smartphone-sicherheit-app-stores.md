@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Smartphone-Sicherheit, Teil 2: Woher kommen die Apps?"
+date: 2027-01-02 15:00:00 +0100
 ---
 
 Teil 2 der Serie über Smartphone-Sicherheit. Nach dem Betriebssystem geht es um die Frage, woher die Apps kommen. Vier Quellen stehen im Mittelpunkt: der Play Store, Aurora Store, F-Droid und Obtainium. Die Fakten stammen aus den verlinkten Quellen, Stand 18.12.2026. Der Abschnitt „Mein Eindruck“ ist meine eigene Einschätzung.
