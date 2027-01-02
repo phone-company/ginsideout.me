@@ -5,6 +5,8 @@ title: "David Bowie wäre 80: Berliner Jahre und das Jubiläumsjahr Bowie80"
 
 Am 8. Januar 2027 wäre David Bowie 80 Jahre alt geworden. Die Angaben stammen aus den verlinkten Quellen.
 
+<img src="/assets/doodle-bowie.svg" alt="Die Zahl 80 in gelben Pixeln zwischen Sternen" width="144" height="96">
+
 ## Die Berliner Jahre
 
 Von 1976 bis 1978 lebte Bowie in Berlin-Schöneberg, in einer Sieben-Zimmer-Wohnung im ersten Stock des Hauses Hauptstraße 155. Auch der Musiker Iggy Pop wohnte dort eine Zeit lang. Laut Visit Berlin wohnten beide zuerst gemeinsam im Vorderhaus, später zog Iggy Pop in das Gebäude im Hinterhof. Der Tagesspiegel nennt die Hansa-Studios in Kreuzberg als den Ort, an dem in dieser Zeit drei seiner besten Alben entstanden. An seinem früheren Wohnhaus wurde im August 2016 eine Gedenktafel enthüllt.
