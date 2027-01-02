@@ -3,7 +3,7 @@ layout: post
 title: "David Bowie wäre 80: Berliner Jahre und das Jubiläumsjahr Bowie80"
 ---
 
-Am 8. Januar 2027 wäre David Bowie 80 Jahre alt geworden. Das Bild im Kopf der Seite zeigt an dem Tag eine gelbe 80 zwischen Sternen, ein eigenes Pixelbild. Die Angaben stammen aus den verlinkten Quellen.
+Am 8. Januar 2027 wäre David Bowie 80 Jahre alt geworden. Die Angaben stammen aus den verlinkten Quellen.
 
 ## Die Berliner Jahre
 
