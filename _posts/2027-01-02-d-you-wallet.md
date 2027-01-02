@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "d-you: Die staatliche Wallet, Voraussetzungen und offene Fragen zum Start"
+date: 2027-01-02 11:00:00 +0100
 ---
 
 Am 2. Januar 2027 soll d-you starten, die staatliche digitale Brieftasche für den Personalausweis auf dem Smartphone. Dieser Beitrag erklärt, was d-you ist, welche Smartphones die App nutzen können und was zum Start noch offen ist. Stand: 31.12.2026. Alle Angaben stammen aus den verlinkten Quellen, bei Widersprüchen steht das ausdrücklich dabei.
@@ -33,6 +34,8 @@ Bei der PIN scheitern laut Berliner Kurier viele. Die Berliner Zeitung berichtet
 
 ## Was zum Start noch offen ist
 
+**Aktualisierung vom 2. Januar 2027.** Laut mobiFlip und Yahoo Nachrichten ist d-you am 2. Januar 2027 im Google Play Store und im Apple App Store erschienen. Bei den nicht unterstützten Geräten berichtet Notebookcheck am 2. Januar, dass keine Galaxy-S-Modelle mehr auf der Liste stehen. Gelistet bleiben demnach die Galaxy A34, A35, A54, A55 und A56, das Xiaomi 11T und 12T sowie einzelne Redmi-, Poco- und Cubot-Modelle. Notebookcheck weist darauf hin, dass die App auf den gestrichenen Modellen nicht bestätigt funktioniert. Die vollständige Liste steht laut mobiFlip in der offiziellen FAQ und kann sich ändern.
+
 **Sicherheitsniveau.** Das Bundesamt für Sicherheit in der Informationstechnik (BSI) hat keine Einwände gegen den Start erhoben, knüpft seine Zustimmung aber an Auflagen. Die App erreicht zunächst nur die mittlere von drei Stufen („substanziell“), nicht die höchste („hoch“). Laut t-online rechnet das BSI mit Angriffen. Kastl nennt in ihrem Vortrag die Folge: Für 20 der 63 geplanten Anwendungsfälle reicht die mittlere Stufe nicht.
 
 **Der Vortrag auf dem Chaos Communication Congress.** Der Sicherheitsforscher Martin Tschirsich zeigte am 27. Dezember 2026 auf dem 40C3 in Hamburg zwei Angriffe, beide in der Testumgebung der Wallet. Beim „Credential Lending“ lassen sich Nachweise durch einen Wechsel des Wallet-Besitzers weitergeben. Beim „Credential Stealing“ gaben Teilnehmende einer Nutzerstudie gegen 5 Euro ihren Ausweis und ihre PIN ab, und er leitete die Daten per Relay-Angriff auf ein anderes Smartphone weiter. Tschirsich geht davon aus, dass die Angriffe auch mit der veröffentlichten App funktionieren würden.
@@ -45,7 +48,7 @@ Der Entwickler Common Codes widerspricht: Die Szenarien seien nur theoretisch sk
 
 **Kritik.** Kastl bezeichnet d-you laut Tagesspiegel als bislang keine Wallet, sondern „einfach nur eine sehr teure App“. Sie spricht außerdem von einem „faktischen Nutzungsdruck“, etwa durch Alterskontrollen im Internet. Der Verbraucherzentrale Bundesverband kritisiert, dass die pseudonyme Nutzung nicht von Anfang an verfügbar ist.
 
-[t-online](https://www.t-online.de/digital/aktuelles/id_101590700/-d-you-app-bsi-rechnet-mit-cyber-angriffen-auf-die-digitale-brieftasche-.html) · [netzpolitik.org: Vortrag von Tschirsich](https://netzpolitik.org/2026/sicherheitsforscher-warnt-kriminelle-koennen-digitale-brieftasche-d-you-kapern/) · [netzpolitik.org: Kritik von Kastl](https://netzpolitik.org/2026/digitale-brieftasche-dyou-von-gebrochenen-versprechen-und-faktischem-nutzungszwang/) · [web.de](https://web.de/magazine/digital/smartphone-ausweis-app-d-you-start-43064938) · [Tagesspiegel](https://www.tagesspiegel.de/wirtschaft/sicherheitslucken-bei-digitaler-brieftasche-d-you-zieht-wildbergers-ministerium-noch-die-reissleine-16462142.html) · [Berliner Kurier](https://www.berliner-kurier.de/article/d-you-personalausweis-smartphone-2027-10437638)
+[mobiFlip, 2.1.2027](https://www.mobiflip.de/d-you-deutschlands-digitaler-ausweis-ist-ab-sofort-verfuegbar/) · [Notebookcheck, 2.1.2027](https://www.notebookcheck.net/Germany-s-d-you-app-is-out-Galaxy-S22-and-S24-off-the-block-list.1494382.0.html) · [Yahoo Nachrichten, 2.1.2027](https://de.nachrichten.yahoo.com/digitaler-perso-neue-bundes-app-083000348.html) · [t-online](https://www.t-online.de/digital/aktuelles/id_101590700/-d-you-app-bsi-rechnet-mit-cyber-angriffen-auf-die-digitale-brieftasche-.html) · [netzpolitik.org: Vortrag von Tschirsich](https://netzpolitik.org/2026/sicherheitsforscher-warnt-kriminelle-koennen-digitale-brieftasche-d-you-kapern/) · [netzpolitik.org: Kritik von Kastl](https://netzpolitik.org/2026/digitale-brieftasche-dyou-von-gebrochenen-versprechen-und-faktischem-nutzungszwang/) · [web.de](https://web.de/magazine/digital/smartphone-ausweis-app-d-you-start-43064938) · [Tagesspiegel](https://www.tagesspiegel.de/wirtschaft/sicherheitslucken-bei-digitaler-brieftasche-d-you-zieht-wildbergers-ministerium-noch-die-reissleine-16462142.html) · [Berliner Kurier](https://www.berliner-kurier.de/article/d-you-personalausweis-smartphone-2027-10437638)
 
 ## Mehr zu 2027
 
